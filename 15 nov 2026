@@ -1,0 +1,84 @@
+// Step 1: Declare Variables
+const studentName = "shraddha";
+const age = 20;
+
+let maths = 80;
+let science = 90;
+let english = 70;
+
+// Store initial maths marks to display in the report before adding bonus
+const initialMaths = maths;
+const bonusMarks = 5;
+
+// Step 2: Perform Calculations
+let initialTotal = maths + science + english;
+let initialPercentage = (initialTotal / 300) * 100;
+
+// Add 5 bonus marks to Maths using +=
+maths += bonusMarks;
+
+// Calculate updated total and percentage (3 subjects * 100 = 300 max marks)
+const totalMarks = maths + science + english;
+const percentage = (totalMarks / 300) * 100;
+
+// Step 3: Apply If-Else Conditions for Grade
+let grade;
+if (percentage >= 90) {
+  grade = "A+";
+} else if (percentage >= 75) {
+  grade = "A";
+} else if (percentage >= 60) {
+  grade = "B";
+} else if (percentage >= 40) {
+  grade = "C";
+} else {
+  grade = "Fail";
+}
+
+// Step 4: Check Pass or Fail (at least 40 in every subject)
+let finalResult;
+if (maths >= 40 && science >= 40 && english >= 40) {
+  finalResult = "Pass";
+} else {
+  finalResult = "Fail";
+}
+
+// Step 5: Display Final Report
+console.log("----- STUDENT RESULT REPORT -----\n");
+console.log(`Student Name: ${studentName}`);
+console.log(`Age: ${age}\n`);
+
+console.log(`Maths: ${initialMaths}`);
+console.log(`Science: ${science}`);
+console.log(`English: ${english}\n`);
+
+console.log(`Bonus Marks in Maths: ${bonusMarks}\n`);
+
+console.log(`Total Marks: ${totalMarks}`);
+console.log(`Percentage: ${percentage.toFixed(2)}%\n`);
+
+console.log(`Grade: ${grade}`);
+console.log(`Final Result: ${finalResult}`);
+
+// Bonus Challenge
+console.log("\n----- PERFORMANCE REMARKS -----");
+
+if (maths > 90) {
+  console.log("High Achiever in Maths: Scored above 90!");
+}
+
+if (maths < 35 || science < 35 || english < 35) {
+  console.log("Warning: Scored below 35 in one or more subjects.");
+}
+
+if (percentage >= 90) {
+  console.log("Excellent Performance");
+} else if (percentage < 40) {
+  console.log("Needs Improvement");
+}
+
+
+
+
+command
+node student-result.js
