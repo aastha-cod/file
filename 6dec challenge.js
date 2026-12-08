@@ -8,8 +8,8 @@ console.log("\n=== STUDENT MANAGEMENT SYSTEM ===");
 const studentDatabase = [
   { id: "S101", name: "Shraddha gupta", age: 20, course: "Computer Science", marks: 91 },
   { id: "S102", name: "Sanju gupta", age: 21, course: "Data Science", marks: 78 },
-  { id: "S103", name: "Siddharth Rao", age: 19, course: "Cybersecurity", marks: 84 },
-  { id: "S104", name: "Diya Patel", age: 22, course: "AI & ML", marks: 95 },
+  { id: "S103", name: "shreyansh gupta ", age: 19, course: "Cybersecurity", marks: 84 },
+  { id: "S104", name: "Devansh kasoudhan", age: 22, course: "AI & ML", marks: 95 },
 ];
 
 // 1. Display all student details
